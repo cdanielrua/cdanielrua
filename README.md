@@ -1,4 +1,8 @@
-# 👋 ¡Hola, soy Daniel Rua!
+<h1 align="center">👋 Hola, soy Daniel Rua</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub%20PRO-blueviolet?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/Ingeniero%20Electrónico-IA%20%26%20Software-blue?style=for-the-badge"/>
+</p>
 
 🎯 **Ingeniero Electrónico** enfocado en **reconocimiento de patrones, inteligencia artificial y aprendizaje autónomo**.  
 Apasionado por la **programación eficiente**, tanto a **bajo nivel** (C/C++) como en **alto nivel** (Python), y por el **desarrollo de software** orientado a resultados reales y optimización de recursos.
